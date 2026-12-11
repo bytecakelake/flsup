@@ -12,3 +12,8 @@
   python3 flsup -prefix=/home/music -extension=mp3 >> filelist.txt
 ```
 > 간단하죠?
+
+
+## 라이선스
+
+Apache License 2.0 — [LICENSE](LICENSE)를 참고하세요. (2026-12 MIT에서 변경)

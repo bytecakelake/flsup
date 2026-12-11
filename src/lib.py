@@ -1,3 +1,6 @@
+# Copyright 2024 bytecakelake
+# SPDX-License-Identifier: Apache-2.0
+
 from pkg import *
 
 def listup(prefix: PATH, extension: str):
